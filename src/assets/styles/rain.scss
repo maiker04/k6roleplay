@@ -1,0 +1,27 @@
+.rain-container {
+  position: sticky;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100vh;
+  pointer-events: none;
+  overflow: hidden;
+  z-index: 0;
+}
+
+.rain-drop {
+  position: absolute;
+  top: -10vh;
+  width: 1px;
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 50%;
+  animation-name: fall;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+}
+
+@keyframes fall {
+  to {
+    transform: translateY(110vh) translateX(-5vw) rotate(15deg);
+  }
+}
